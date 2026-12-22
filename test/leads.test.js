@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { startTestServer, addUser } from './helpers.js';
+import { startTestServer, addUser } from '../support/helpers.js';
 
 test('health check responds', async () => {
   const t = await startTestServer();
